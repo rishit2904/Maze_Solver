@@ -208,14 +208,7 @@ pnpm dev
 
 ---
 
-## 👨‍💻 Authors
 
-**Rishit Girdhar  --> (220962050)**
-</br>
-**Anbar Althaf   ----->  (220962051)**
-</br>
-*CSE 4478 – Reinforcement Learning*
-</br>
 Department of Computer Science and Engineering ( AI & ML )
 
 ---
